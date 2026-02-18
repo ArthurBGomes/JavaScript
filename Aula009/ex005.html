@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body { 
+            background-color: blue;
+            color: white;
+            font: normal 18px Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h1>Iniciando estudos DOM</h1>
+    <p>aqui vai o resultado</p>
+    <p>aprendendo a usar o <b>DOM</b> em JavaScript</p>
+    <div id="msg ">Clique em Mim</div>
+    <script>
+        var corpo = window.document.body
+        
+        var p1 = window.document.getElementsByTagName("p")[0].innerText = "Olá Mundo!" // getElementsByClassName() ou getElementById()
+        /*var d = window.document.getElementById("msg")
+        d.style.backgroundColor = "red"
+        d.style.color = "white"
+        d.style.width = "200px" */
+        var d = window.document.querySelector("#msg") // querySelectorAll() para selecionar vários elementos
+        
+    </script>
+</body>
+</html>
