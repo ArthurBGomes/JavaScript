@@ -1,0 +1,36 @@
+
+body{
+    background-color: rgb(224, 119, 6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+
+}
+div{
+   
+    background-color:  white;
+    box-shadow: 5px 10px 10px 5px rgba(0,0,0,0.75);
+    margin: 0;
+    width: 450px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font: normal normal normal 20px "Open Sans", sans-serif;
+    padding: -10px;
+    gap: 10px;
+}
+#texto{
+    margin: 0;
+    font-size: 40px;
+    justify-content: center;
+    text-align: center;
+
+}
+footer{
+    margin-top: 20px;
+    font-size: 20px;
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="contagem.css">
+</head>
+<body>
+    <header>
+        <h1>Contagem </h1>
+
+    </header>
+    <section>
+        <div>
+           <p>Inicio: <input type="number" name="inicio" id="inicio"> </p> 
+            <p>Fim: <input type="number" name="fim" id="fim"></p> <!-- Valor que sai de um input é uma string,precisa converter usando Number() -->
+            <p>Passo: <input type="number" name="passo" id="passo"></p>
+            <input type="button" value="Contar" onclick="contar()">
+        </div>
+        <div id= "res">Preparando a contagem</div>
+    </section>
+    <script src="contagem.js"></script>
+</body>
+</html>

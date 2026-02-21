@@ -1,0 +1,49 @@
+
+body{
+    background-color: rgb(3, 83, 255);
+    font:  15pt Arial;
+
+}
+header{
+    color: white;
+    text-align: center;
+
+}
+section{
+   
+    background:  white;
+    box-shadow: 5px 8px 8px 5px rgba(0,0,0,0.75);
+    margin: auto;
+    width: 500px;
+    padding: 15px;
+    border-radius: 10px;
+    z-index: 1;
+
+}
+
+footer{
+    margin-top: 20px;
+    color: white;
+    font-style: italic;
+    text-align: center;
+}
+
+/* Resultado: alinhar texto e imagem lado a lado e centralizados */
+#res{
+    margin-top: 15px;
+    padding: 10px;
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 10px;
+    justify-content: center;
+    gap: 20px;
+    background: #f4f4f4;
+    border-radius: 8px;
+}
+
+#res img{
+    width: 200px;
+    border-radius: 80px;
+    display: block;
+}
+
